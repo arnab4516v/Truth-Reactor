@@ -1,0 +1,158 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Truth Reactor | Truth Is Under Attack</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Truth <span> Reactor</span>
+        </div>
+
+        <div class="system-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- INTRO -->
+
+        <section class="hero">
+
+            <div class="eyebrow">
+                THE TRUTH PROTOCOL / 001
+            </div>
+
+            <h1>
+                THE TRUTH IS
+                <br>
+                UNDER <span>ATTACK.</span>
+            </h1>
+
+            <h2>WHO CAN YOU TRUST?</h2>
+
+            <p>
+                The world is drowning in misinformation.
+                Every headline hides a story.
+                Every claim deserves an investigation.
+                Don't believe everything you see.
+            </p>
+
+        </section>
+
+
+        <!-- NEWS INPUT -->
+
+        <section class="verify-card">
+
+            <div class="card-header">
+
+                <div>
+                    <span class="small-label">INTELLIGENCE TERMINAL</span>
+                    <h3>WHAT'S THE CLAIM?</h3>
+                </div>
+
+                <span class="live-status">● LIVE</span>
+
+            </div>
+
+
+            <div class="input-area">
+
+                <textarea
+                    id="newsInput"
+                    maxlength="5000"
+                    placeholder="Paste your news headline, article or claim here..."
+                ></textarea>
+
+                <div class="input-info">
+                    <span>ENTER THE CLAIM YOU WANT TO INVESTIGATE</span>
+                    <span>MAX 5000 CHARACTERS</span>
+                </div>
+
+            </div>
+
+
+            <!-- VERIFY BUTTON -->
+
+            <button type="button" id="checkButton" class="verify-btn">
+
+                <span>KNOW YOUR FACT</span>
+                <span class="arrow">↗</span>
+
+            </button>
+
+
+            <div class="security-note">
+                ⚡ POWERED BY MACHINE LEARNING
+            </div>
+
+
+            <!-- RESULT SECTION -->
+
+            <div class="result-box">
+
+                <div class="result-heading">
+                    <span class="status-dot"></span>
+                    INTELLIGENCE REPORT
+                </div>
+
+                <div id="result" class="result">
+                    Awaiting investigation...
+                    <br><br>
+                    Your verification result will appear here.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM MESSAGE -->
+
+        <section class="bottom-message">
+
+            THINK BEFORE YOU BELIEVE.
+            <span>VERIFY BEFORE YOU SHARE.</span>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <span>DOOM NIGHT © 2026</span>
+
+        <span>TRUTH MATTERS.</span>
+
+    </footer>
+
+
+    <!-- YOUR EXISTING JAVASCRIPT -->
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
+```
